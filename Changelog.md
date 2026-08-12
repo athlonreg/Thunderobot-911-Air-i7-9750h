@@ -1,3 +1,5 @@
+- 2021.12.1
+  - Update OpenCore to 0.7.6
 - 2021.11.2
   - Update OpenCore to 0.7.5
   - Update AirportItlwm for Monterey
