@@ -6,7 +6,7 @@
 - 引导升级至 OpenCore 1.0.8 RELEASE，补齐配置字段与 `HideVerbose`，修正 HfsPlus 文件名，合并重复的 UIScale 设置。
 - 更新 Lilu 1.7.2、VirtualSMC/SMCProcessor/SMCSuperIO/SMCBatteryManager/SMCLightSensor 1.3.8、WhateverGreen 1.7.1、AppleALC 1.9.8、NVMeFix 1.1.3、USBInjectAll 0.7.5。
 - CPUFriend、ECEnabler、RealtekRTL8111、VoodooPS2、VoodooI2C、HoRNDIS、NoTouchID 等机型专用驱动按原配置保留，未在无实机验证时批量替换。
-- AirportItlwm 2.0.0、IntelBluetoothFirmware 2.0.0 和 BlueToolFixup 2.6.1 已从核心 EFI 移出，转入 `experimental/be200-tahoe-26.7.3` 单独评估。
+- AirportItlwm 2.0.0、IntelBluetoothFirmware 2.0.0 和 BlueToolFixup 2.6.1 已从核心 EFI 移出，转入 `experimental/wireless-bluetooth-tahoe-26.7.3` 单独评估。
 - 原 EFI 备份：`Backup/EFI-master-38a692357b46.zip`，SHA-256 `162eb8e7635f203a3a78b07d5473159edd229cbc4d55dd39591893618a010663`。
 - 核心配置 SHA-256：`a010c7522a66741ae43b2fc1c8af82c252d5d4f29edd47356b0b4c265e5c1faa`。
 - OpenCore 1.0.8 `ocvalidate` 结果为 `No issues found.`；启用路径和 Kext 文件检查通过。
