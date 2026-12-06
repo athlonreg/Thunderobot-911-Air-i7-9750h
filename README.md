@@ -1,5 +1,14 @@
 # Thunderobot-911-Air-i7-9750h
 
+## 无线与蓝牙实验分支
+
+- 本分支：`experimental/wireless-bluetooth-tahoe-26.7.3`，目标系统写作 macOS Tahoe 26.7.3；未在实机验证。
+- 从核心 EFI 移出的 AirportItlwm 2.0.0 已恢复；这是原仓库中的上游版本，不是 AirportItlwm-Tahoe 2.0.0，不能据版本数字推断支持 Tahoe。
+- 蓝牙更新为 IntelBluetoothFirmware 2.5.1 与 BlueToolFixup 2.7.2；未加入 IntelBTPatcher 或 IntelBluetoothInjector。
+- 本机无线网卡为 Intel AC 9462。AirportItlwm-Tahoe 2.0.0 的公开支持列表是 AX201/AX210/AX211/BE200，不包含 AC 9462，因此本分支不构成 Tahoe 下的 Wi-Fi 可用性承诺。
+- 实验配置 SHA-256：`e4e742f2175b8337b3511498a4bd2fa9131f636501e31d70d8d70b801a249245`。
+- OpenCore 1.0.8 `ocvalidate` 结果为 `No issues found.`；Wi-Fi、蓝牙、睡眠唤醒、AirDrop、Handoff 和 Continuity 均未验证。
+
 ## OpenCore 1.0.8 升级记录
 
 - 本次分支：`update/opencore-1.0.8-tahoe-26.7.3`，目标系统为 macOS Tahoe 26.7.3；尚未在本机验证。
