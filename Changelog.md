@@ -1,3 +1,10 @@
+- 2026-12-6
+  - 新增 `update/opencore-1.0.8-tahoe-26.7.3`，目标系统为 macOS Tahoe 26.7.3；未在本机验证。
+  - 升级 OpenCore 至 1.0.8 RELEASE，补齐配置字段、HideVerbose 和 HfsPlus 文件名，合并重复的 UIScale 设置。
+  - 更新 Lilu 至 1.7.2；VirtualSMC 系列至 1.3.8；WhateverGreen 至 1.7.1；AppleALC 至 1.9.8；NVMeFix 至 1.1.3；USBInjectAll 至 0.7.5。
+  - 机型专用 Voodoo、CPUFriend、ECEnabler、Realtek、HoRNDIS、NoTouchID 驱动保持原版本。
+  - AirportItlwm、IntelBluetoothFirmware 和 BlueToolFixup 从核心 EFI 移出，转入独立实验分支。
+  - 核心配置通过 OpenCore 1.0.8 ocvalidate；未声称 AC 9462 或 Continuity 在 Tahoe 下可用。
 - 2021.11.2
   - Update OpenCore to 0.7.5
   - Update AirportItlwm for Monterey
