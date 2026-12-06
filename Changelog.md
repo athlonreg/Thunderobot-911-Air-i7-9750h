@@ -1,3 +1,8 @@
+- 2026-12-6（实验分支）
+  - 新增 `experimental/wireless-bluetooth-tahoe-26.7.3`。
+  - 恢复原 AirportItlwm 2.0.0，并将 IntelBluetoothFirmware 更新至 2.5.1、BlueToolFixup 更新至 2.7.2。
+  - 未加入 IntelBTPatcher 或 IntelBluetoothInjector；AC 9462 在 Tahoe 下的 Wi-Fi/蓝牙功能未验证。
+  - 实验配置通过 OpenCore 1.0.8 ocvalidate。
 - 2026-12-6
   - 新增 `update/opencore-1.0.8-tahoe-26.7.3`，目标系统为 macOS Tahoe 26.7.3；未在本机验证。
   - 升级 OpenCore 至 1.0.8 RELEASE，补齐配置字段、HideVerbose 和 HfsPlus 文件名，合并重复的 UIScale 设置。
